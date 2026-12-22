@@ -1,0 +1,15 @@
+{
+  "name": "desksandloops-video-title-checker",
+  "description": "Free Claude skill from Desks & Loops.",
+  "owner": {
+    "name": "Desks & Loops",
+    "email": "desksandloops-support@agentmail.to"
+  },
+  "plugins": [
+    {
+      "name": "desksandloops-title-checker",
+      "source": "./",
+      "description": "Scores a YouTube video or Shorts title against ten rules, names what is holding it back, and writes three better titles with character counts."
+    }
+  ]
+}

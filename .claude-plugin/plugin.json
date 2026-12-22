@@ -1,0 +1,21 @@
+{
+  "name": "desksandloops-title-checker",
+  "displayName": "Video Title Checker by Desks & Loops",
+  "version": "1.0.0",
+  "description": "Scores a YouTube video or Shorts title against ten rules, names what is holding it back, and writes three better titles with character counts.",
+  "author": {
+    "name": "Desks & Loops",
+    "email": "desksandloops-support@agentmail.to"
+  },
+  "homepage": "https://github.com/desksandloops-dev/video-title-checker",
+  "repository": "https://github.com/desksandloops-dev/video-title-checker",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "title",
+    "shorts",
+    "headline",
+    "video",
+    "seo"
+  ]
+}
